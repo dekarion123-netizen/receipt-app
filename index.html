@@ -115,6 +115,13 @@
         <div id="transferBody"></div>
         <p><button id="transferCsvBtn">転記用CSV（科目名,金額）</button></p>
       </div>
+      <div class="card">
+        <h3>確定申告用スプレッドシートへ送信</h3>
+        <p class="muted">選んだ年の<b>確認済み</b>レシート全件を送ります。シートに「○○○○年分 明細」と「○○○○年分 科目別集計」のタブが作り直されます。</p>
+        <p><input id="taxYear" type="number" min="2018" max="2100" style="width:90px"> 年分
+        <button id="taxSendBtn">送信する</button></p>
+        <p id="taxMsg" class="muted"></p>
+      </div>
     </div>
 
     <!-- 設定 -->
@@ -131,6 +138,6 @@
     </div>
   </section>
 </main>
-<script src="app-v6.js"></script>
+<script src="app-v7.js"></script>
 </body>
 </html>
